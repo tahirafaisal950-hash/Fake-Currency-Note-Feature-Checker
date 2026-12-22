@@ -1,8 +1,8 @@
 import cv2
 import numpy as np
 import streamlit as st
-from .align import align_note
-from .quality import check_quality
+from align import align_note
+from quality import check_quality
 
 st.title("Currency Note Feature Checker")
 file = st.file_uploader("Note ki photo (plain dark background par)", type=["jpg", "jpeg", "png"])
